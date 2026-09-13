@@ -108,8 +108,8 @@
   .photo-frame{
     position: relative;
     flex-shrink: 0;
-    width: clamp(140px, 22vh, 220px);
-    height: clamp(180px, 28vh, 280px);
+    width: 200px;
+    height: 200px;
     border: 1px solid var(--line);
     background: var(--surface);
   }
