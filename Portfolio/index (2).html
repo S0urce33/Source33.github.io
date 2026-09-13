@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O Teu Nome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <span class="corner tl"></span>
+  <span class="corner tr"></span>
+  <span class="corner bl"></span>
+  <span class="corner br"></span>
+
+  <div class="hud-status">
+    <span class="dot" aria-hidden="true"></span>
+    DISPONÍVEL PARA PROJETOS
+  </div>
+
+  <div class="hud-location">
+    <div class="place">Faro, Portugal</div>
+    <div>37.0194° N, 7.9322° W</div>
+  </div>
+
+  <main class="stage">
+    <div class="card">
+
+      <!-- FOTO: substitui o src abaixo pelo caminho da tua foto -->
+      <div class="photo-frame">
+        <img src="foto.jpg" alt="Gonçalo Ramos" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="fallback" style="display:none;">XX</div>
+        <span class="tick tl"></span>
+        <span class="tick tr"></span>
+        <span class="tick bl"></span>
+        <span class="tick br"></span>
+      </div>
+
+      <div class="info">
+        <!-- NOME e TAGLINE: edita aqui -->
+        <h1 class="name">Gonçalo Ramos</h1>
+        <p class="tagline">Estudante de Engenharia Eletrotécnica e de Computadores na UAlg-ISE</p>
+
+        <hr class="divider">
+
+        <!-- CONTACTOS: edita valores e links -->
+        <div class="contacts">
+          <div class="contact-row">
+            <span class="label">EMAIL</span>
+            <a class="value" href="mailto:teu@email.com">goncaloramos741@gmail.com</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">LINKEDIN</span>
+            <a class="value" href="https://linkedin.com/in/teuperfil" target="_blank" rel="noopener">linkedin.com/in/teuperfil</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">GITHUB</span>
+            <a class="value" href="https://github.com/S0urce33" target="_blank" rel="noopener"><img src="721954.webp" alt="GitHub" style="width: 16px; height: 16px;"></a>
+          </div>
+        </div>
+          <div class="stack">
+          <span class="stack-label">STACK</span>
+          <div class="stack-icons">
+            <span class="icon-chip"><img src="pngwing.com.png" alt="C" width="24px" height="24px"><i class="devicon-javascript-plain"></i></span>
+            <span class="icon-chip"><img src="c-.png" alt="c++" width="24px" height="24px"><i class="devicon-typescript-plain"></i></span>
+            <span class="icon-chip"><img src="html-5.png" alt="HTML5" height="24px" width="24px"><i class="devicon-python-plain"></i></span>
+            <span class="icon-chip"><img src="css-3.png" alt="CSS3" height="24px" width="24px"><i class="devicon-react-original"></i></span>
+            <span class="icon-chip"><img src="python-logo-only.png" alt="Python" width="24px" height="24px"><i class="devicon-nodejs-plain"></i></span>
+            <span class="icon-chip"><i class="devicon-docker-plain"></i></span>
+            <span class="icon-chip"><i class="devicon-postgresql-plain"></i></span>
+            <span class="icon-chip"><i class="devicon-git-plain"></i></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
